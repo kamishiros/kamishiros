@@ -6,3 +6,4 @@
 </p>
 
 ㅤ　　　　　　　　　　　　　　　　　　　 　　　　　[ata](https://rul.atabook.org/) ㅤ　 [rentry](https://rentry.org/cannlbaiism) ㅤ　 [prns](https://en.pronouns.page/@ruikito)
+[strawpage](https://ruishlro.straw.page) i have a strawpage now wow
