@@ -2,8 +2,10 @@
   <img src="https://file.garden/axBidn5qhSgIjd5C/GE230lIasAAdGGR.jpeg" width="400">
 </p>
 <p align="center">
-  heㅤ　　him
+५  　　heㅤ　　him
+</p>
+<p align="center">
+masc terms only
 </p>
 
-ㅤ　　　　　　　　　　　　　　　　　　　 　　　　　[ata](https://rul.atabook.org/) [rentry](https://rentry.org/cannlbaiism) [prns](https://en.pronouns.page/@ruikito)
-[strawpage](https://ruishlro.straw.page) i have a strawpage now wow
+ㅤ　　　　　　　　　　　　　　　　　　　 　　　　　
